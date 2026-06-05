@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Calendar | OSEKA VILLA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="mobile-header">
+            <div class="sidebar-logo" style="margin-bottom:0;">
+    <img src="images/logo.png" alt="OSEKA VILLA Logo" class="logo-img">
+    OSEKA<span>VILLA</span>
+</div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+        <aside class="sidebar" id="sidebar">
+            <a href="index.html" class="sidebar-logo">
+    <img src="images/logo.png" alt="OSEKA VILLA Logo" class="logo-img">
+    OSEKA<span>VILLA</span>
+</a>
+            <nav class="sidebar-nav">
+                <a href="index.html">🏠 Home</a>
+                <a href="about.html">📖 About</a>
+                <a href="admissions.html">🎒 Admissions</a>
+                <a href="programs.html">📚 Programs</a>
+                <a href="staff.html">👩‍🏫 Staff</a>
+                <a href="gallery.html">🖼️ Gallery</a>
+                <a href="events.html" class="active">📅 Events</a>
+                <a href="testimonials.html">💬 Testimonials</a>
+                <a href="blog.html">📝 Blog</a>
+                <a href="sponsorship.html">🤝 Partnership</a>
+                <a href="contact.html">✉️ Contact</a>
+            </nav>
+            <a href="contact.html" class="sidebar-cta">Enroll Now</a>
+        </aside>
+        <main class="main-content">
+            <div class="page-section">
+                <span class="section-label">What's happening</span>
+                <h1 class="section-title">School Events & Calendar</h1>
+                <p style="color:var(--text-medium); margin-bottom:32px; max-width:700px;">
+                    Every term is full of little celebrations, parent gatherings, and days that children talk about for weeks. Here’s what’s coming up. (Dates may shift slightly — we’ll always confirm via the class WhatsApp groups.)
+                </p>
+
+                <!-- Upcoming Events -->
+                <div style="display:grid; gap:20px; margin-bottom:48px;">
+                    <div class="card" style="text-align:left; display:flex; gap:16px; align-items:flex-start;">
+                        <div style="min-width:60px; text-align:center; font-weight:800; font-size:1.2rem; background:var(--orange-light); padding:12px 8px; border-radius:var(--radius-sm); color:var(--orange-dark);">🗓️<br>15 May<br>2026</div>
+                        <div><h3 style="margin-bottom:4px;">Open Morning</h3><p style="color:var(--text-medium);">Prospective families are invited to tour the school, meet teachers, and enjoy light refreshments. 9am – 11am. No need to book — just drop in.</p></div>
+                    </div>
+                    <div class="card" style="text-align:left; display:flex; gap:16px; align-items:flex-start;">
+                        <div style="min-width:60px; text-align:center; font-weight:800; font-size:1.2rem; background:var(--orange-light); padding:12px 8px; border-radius:var(--radius-sm); color:var(--orange-dark);">🎨<br>30 May<br>2026</div>
+                        <div><h3 style="margin-bottom:4px;">Children’s Art Exhibition</h3><p style="color:var(--text-medium);">Our little artists showcase their work. Parents, grandparents, and friends welcome. Refreshments served. From 2pm in the school hall.</p></div>
+                    </div>
+                    <div class="card" style="text-align:left; display:flex; gap:16px; align-items:flex-start;">
+                        <div style="min-width:60px; text-align:center; font-weight:800; font-size:1.2rem; background:var(--orange-light); padding:12px 8px; border-radius:var(--radius-sm); color:var(--orange-dark);">🏅<br>12 Jun<br>2026</div>
+                        <div><h3 style="margin-bottom:4px;">Sports Day</h3><p style="color:var(--text-medium);">Sack races, tug‑of‑war, and a parents vs. teachers relay! Full day of fun. Children wear house colours (details sent home).</p></div>
+                    </div>
+                    <div class="card" style="text-align:left; display:flex; gap:16px; align-items:flex-start;">
+                        <div style="min-width:60px; text-align:center; font-weight:800; font-size:1.2rem; background:var(--orange-light); padding:12px 8px; border-radius:var(--radius-sm); color:var(--orange-dark);">👨‍👩‍👧<br>25 Jun<br>2026</div>
+                        <div><h3 style="margin-bottom:4px;">Parent‑Teacher Conferences</h3><p style="color:var(--text-medium);">One‑on‑one meetings to discuss your child’s progress. 15‑minute slots between 1pm and 5pm. Sign‑up sheet sent via email.</p></div>
+                    </div>
+                    <div class="card" style="text-align:left; display:flex; gap:16px; align-items:flex-start;">
+                        <div style="min-width:60px; text-align:center; font-weight:800; font-size:1.2rem; background:var(--orange-light); padding:12px 8px; border-radius:var(--radius-sm); color:var(--orange-dark);">🎓<br>20 Jul<br>2026</div>
+                        <div><h3 style="margin-bottom:4px;">End‑of‑Term Graduation</h3><p style="color:var(--text-medium);">Celebrating our Primary 6 leavers and all students. Certificate ceremony, performances, and a family picnic in the field. 10am start.</p></div>
+                    </div>
+                </div>
+
+                <!-- Term Dates -->
+                <div style="background:#fff; border-radius:var(--radius-lg); padding:28px; border:2px solid var(--border-light);">
+                    <h2 style="font-weight:700; margin-bottom:16px;">📅 2026 Term Dates (tentative)</h2>
+                    <ul style="list-style:none; padding:0; display:grid; gap:12px;">
+                        <li style="padding:12px 16px; background:var(--off-white); border-radius:var(--radius-sm);"><strong>Term 1:</strong> 12 Jan – 9 Apr (Mid‑term break: 19‑20 Feb)</li>
+                        <li style="padding:12px 16px; background:var(--off-white); border-radius:var(--radius-sm);"><strong>Term 2:</strong> 4 May – 6 Aug (Mid‑term break: 25‑26 Jun)</li>
+                        <li style="padding:12px 16px; background:var(--off-white); border-radius:var(--radius-sm);"><strong>Term 3:</strong> 7 Sep – 3 Dec (Mid‑term break: 22‑23 Oct)</li>
+                    </ul>
+                    <p style="margin-top:16px; color:var(--text-medium); font-style:italic;">All dates are subject to minor adjustments. Enrolled families receive a confirmed calendar in the welcome packet.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div class="sidebar-overlay" id="overlay"></div>
+    <script src="script.js"></script>
+</body>
+</html>
